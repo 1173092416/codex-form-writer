@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word 表格智能填写"
+  short_description: "读取事实材料并智能生成、填写和校验各类 Word 表格文档"
+  default_prompt: "使用 $docx-form-writer，先读取用户已经提供的表格和附件，只问最少必要问题，允许用户用关键词或一句话回答；由模型负责整理和扩写，完成填写及格式、分页检查。"
