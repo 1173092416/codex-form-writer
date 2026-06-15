@@ -19,7 +19,7 @@
 
 | 能力/工具 | 是否必需 | 用途 | 没有时的解决方案 | 获取方式 / 链接 |
 |---|---|---|---|---|
-| 本仓库 `docx-form-writer` | 必需 | 提供 Word 表格识别、写入、校验脚本和写作规则。 | 无。需要先获取本仓库。 | GitHub: `<repo-url>`<br>Windows: `git clone <repo-url> "$env:USERPROFILE\.codex\skills\docx-form-writer"`<br>macOS/Linux: `git clone <repo-url> ~/.codex/skills/docx-form-writer` |
+| 本仓库 `docx-form-writer` | 必需 | 提供 Word 表格识别、写入、校验脚本和写作规则。 | 无。需要先获取本仓库。 | GitHub: `https://github.com/1173092416/codex-form-writer`<br>Windows: `git clone https://github.com/1173092416/codex-form-writer.git "$env:USERPROFILE\.codex\skills\docx-form-writer"`<br>macOS/Linux: `git clone https://github.com/1173092416/codex-form-writer.git ~/.codex/skills/docx-form-writer` |
 | Python 依赖 `python-docx` | 必需 | 读取、检查、写入 `.docx` 表格。 | 运行 `python -m pip install -r requirements.txt` 安装。 | 随本仓库 `requirements.txt` 安装。 |
 | Codex skill 机制 | 使用 `$docx-form-writer` 时必需 | 让 Codex 读取 `SKILL.md`、参考规则和脚本说明，按 skill 工作流处理表格。 | 不用 Codex 时，直接运行 `scripts/` 里的 Python 命令。 | 将本仓库 clone 到 `.codex/skills/docx-form-writer` 后，在 Codex 中使用 `$docx-form-writer`。 |
 | Word、WPS 或 LibreOffice | 必需，至少一个 | 做最终版面检查，确认分页、表格断裂、签字日期区域和字体显示。脚本只能做结构、提示语、字体字号等检查，不能替代视觉检查。 | 安装任一 Office 工具；或把 DOCX 打开后导出 PDF/XPS，再逐页检查。 | 使用 Microsoft Word、WPS Office 或 LibreOffice 官方渠道安装。 |
@@ -54,13 +54,13 @@ npx skills find desktop automation
 Windows:
 
 ```powershell
-git clone <repo-url> "$env:USERPROFILE\.codex\skills\docx-form-writer"
+git clone https://github.com/1173092416/codex-form-writer.git "$env:USERPROFILE\.codex\skills\docx-form-writer"
 ```
 
 macOS / Linux:
 
 ```bash
-git clone <repo-url> ~/.codex/skills/docx-form-writer
+git clone https://github.com/1173092416/codex-form-writer.git ~/.codex/skills/docx-form-writer
 ```
 
 在 Codex 中触发：
